@@ -1,6 +1,6 @@
 ## Enable `FirefallFilter` for your requests
 
-Objectify requires a filter to clean up any thread-local transaction contexts and pending asynchronous operations that remain at the end of a request.  Add this to your WEB-INF/web.xml:
+Firefall requires a filter to clean up any thread-local transaction contexts and pending asynchronous operations that remain at the end of a request.  Add this to your WEB-INF/web.xml:
 
 ```xml
 <filter>
@@ -19,7 +19,7 @@ import javax.servlet.annotation.WebFilter;
 import nz.co.delacour.firefall.core.FirefallFilter;
 
 @WebFilter(urlPatterns = {"/*"})
-public class ObjectifyWebFilter extends FirefallFilter {}
+public class FirefallyWebFilter extends FirefallFilter {}
 ```
 
 ### Guice Alternative
