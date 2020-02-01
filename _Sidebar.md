@@ -1,4 +1,4 @@
 * [[Home]]
 * User's Guide
     * [[Setup]]
-    * [[Queries and Indexes|BasicOperations]]
+    * [[Queries and Indexes|Queries-And-Indexes]]
